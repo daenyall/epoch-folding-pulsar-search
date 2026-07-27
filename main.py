@@ -39,8 +39,9 @@ if __name__ == "__main__":
     plt.xlabel("Testing period [s]")
     plt.ylabel("Signal power")
     plt.grid(True)
-    plt.show()
     plt.savefig("periodogram.png")
+    plt.show()
+
 
 
 

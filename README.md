@@ -24,7 +24,6 @@ Uruchomienie
 python main.py
 ```
 
-Po uruchomieniu programu wygenerowany zostanie wykres z widocznym pikiem w miejscu rzeczywistego okresu sygnału.
+Po uruchomieniu programu wygenerowany zostanie wykres z widocznym pikiem w miejscu rzeczywistego okresu sygnału. Poniżej znaduje się przykładowy wynik. 
 
-Przykładowy wynik: 
 ![Periodogram](periodogram.png)
